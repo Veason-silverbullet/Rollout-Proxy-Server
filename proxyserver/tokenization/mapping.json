@@ -1,0 +1,23 @@
+{
+    "rl-exp-model": "qwen3_5",
+    "Qwen3.5-4B": "qwen3_5",
+    "Qwen3.5-9B-Base": "qwen3_5",
+    "Qwen3.5-9B": "qwen3_5",
+    "Qwen3.5-27B": "qwen3_5",
+    "Qwen3.5-35B-A3B-Base": "qwen3_5",
+    "Qwen3.5-35B-A3B": "qwen3_5",
+    "Qwen3.6-27B": "qwen3_6",
+    "Qwen3.6-35B-A3B": "qwen3_6",
+    "Qwen3.8-27B": "qwen3_8",
+    "Qwen3.8-Flash-Next": "qwen3_8",
+    "Qwen4-35B-A3B": "qwen4",
+    "Gemma-4-12B": "gemma4_12b",
+    "Gemma-4-12B-it": "gemma4_12b_it",
+    "Gemma-4-31B": "gemma4_31b",
+    "Gemma-4-31B-it": "gemma4_31b_it",
+    "GLM-5.3-Flash": "glm5_3",
+    "Llama-3.1-8B-Instruct": "llama3_1",
+    "Llama-3.1-70B-Instruct": "llama3_1",
+    "gpt-oss-20b": "gpt_oss",
+    "gpt-oss-120b": "gpt_oss"
+}
